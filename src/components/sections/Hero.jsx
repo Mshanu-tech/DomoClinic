@@ -103,37 +103,90 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative"
         >
-          <div className="relative rounded-xl3 overflow-hidden shadow-card bg-gradient-to-br from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/10 aspect-square">
-            <HeroIllustration />
-          </div>
+<div className="relative h-[650px] rounded-[32px] overflow-hidden shadow-card bg-slate-100 flex items-center justify-center">
 
-          <motion.div
-            animate={{ y: [0, -12, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute -left-6 top-10 glass rounded-xl2 shadow-soft px-4 py-3 flex items-center gap-3"
-          >
-            <div className="w-9 h-9 rounded-full bg-success/15 flex items-center justify-center">
-              <Activity size={16} className="text-success" />
-            </div>
-            <div>
-              <div className="text-xs text-ink-soft dark:text-slate-400">Heart Rate</div>
-              <div className="font-display font-bold text-ink dark:text-white">72 bpm</div>
-            </div>
-          </motion.div>
+  {/* Background image */}
+  <img
+    src="/images/doctor-child.png"
+    alt="Doctor and patient"
+    className="w-full h-full object-cover object-center"
+    loading="eager"
+  />
 
-          <motion.div
-            animate={{ y: [0, 12, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
-            className="absolute -right-4 bottom-14 glass rounded-xl2 shadow-soft px-4 py-3 flex items-center gap-3"
-          >
-            <div className="w-9 h-9 rounded-full bg-primary/15 flex items-center justify-center">
-              <ShieldCheck size={16} className="text-primary" />
-            </div>
-            <div>
-              <div className="text-xs text-ink-soft dark:text-slate-400">Next Appointment</div>
-              <div className="font-display font-bold text-ink dark:text-white text-sm">Tomorrow, 10:00 AM</div>
-            </div>
-          </motion.div>
+  {/* Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-br from-blue-50/20 to-cyan-100/10" />
+
+  {/* Heart rate card */}
+  <motion.div
+    animate={{ y: [0, -10, 0] }}
+    transition={{ duration: 5, repeat: Infinity }}
+    className="absolute top-8 left-8 glass rounded-3xl px-6 py-4 shadow-xl"
+  >
+    <div className="flex items-center gap-4">
+      <div className="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center">
+        <Activity className="text-green-500" size={20} />
+      </div>
+
+      <div>
+        <p className="text-gray-500 text-sm">Heart Rate</p>
+        <h3 className="font-bold text-2xl">72 bpm</h3>
+      </div>
+    </div>
+  </motion.div>
+
+  {/* Expert doctor card */}
+  <motion.div
+    animate={{ y: [0, 12, 0] }}
+    transition={{ duration: 6, repeat: Infinity }}
+    className="absolute bottom-10 left-8 bg-blue-600 text-white rounded-3xl p-6 w-[260px]"
+  >
+    <h3 className="text-xl font-bold">Expert Doctors</h3>
+
+    <p className="text-sm mt-2 opacity-90">
+      Our team of specialists is here to care for you.
+    </p>
+
+    <div className="flex mt-4">
+      <img
+        src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&q=80"
+        alt="Doctor avatar"
+        className="w-10 h-10 rounded-full border-2 border-white object-cover"
+      />
+
+      <img
+        src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=80"
+        alt="Doctor avatar"
+        className="w-10 h-10 rounded-full border-2 border-white -ml-3 object-cover"
+      />
+
+      <img
+        src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=400&q=80"
+        alt="Doctor avatar"
+        className="w-10 h-10 rounded-full border-2 border-white -ml-3 object-cover"
+      />
+    </div>
+  </motion.div>
+
+  {/* Appointment card */}
+  <motion.div
+    animate={{ y: [0, -10, 0] }}
+    transition={{ duration: 6, repeat: Infinity }}
+    className="absolute bottom-8 right-8 glass rounded-3xl p-5 shadow-xl"
+  >
+    <p className="text-gray-500 text-sm">Next Appointment</p>
+
+    <h3 className="font-bold text-xl">
+      Tomorrow
+    </h3>
+
+    <p className="text-blue-600 font-semibold">
+      10:00 AM
+    </p>
+  </motion.div>
+
+</div>
+
+
         </motion.div>
       </div>
     </section>

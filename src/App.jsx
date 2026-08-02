@@ -23,7 +23,6 @@ export default function App() {
   return (
     <>
       <LoadingScreen show={loading} />
-      <ScrollProgress />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/dashboard" element={<Dashboard />} />

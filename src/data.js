@@ -28,12 +28,12 @@ export const departments = [
 ]
 
 export const doctors = [
-  { name: 'Dr. Arjun Mehta', dept: 'General Physician', exp: '10+ Years', edu: 'MBBS, MD', rating: 4.9 },
-  { name: 'Dr. Neha Verma', dept: 'Pediatrician', exp: '8+ Years', edu: 'MBBS, DCH', rating: 5.0 },
-  { name: 'Dr. Rajesh Kumar', dept: 'Cardiologist', exp: '12+ Years', edu: 'MBBS, DM Cardiology', rating: 4.8 },
-  { name: 'Dr. Pooja Singh', dept: 'Gynecologist', exp: '9+ Years', edu: 'MBBS, MS', rating: 4.9 },
-  { name: 'Dr. Karan Shah', dept: 'Orthopedic Surgeon', exp: '14+ Years', edu: 'MBBS, MS Ortho', rating: 4.7 },
-  { name: 'Dr. Ayesha Khan', dept: 'Dermatologist', exp: '7+ Years', edu: 'MBBS, MD Derma', rating: 4.9 },
+  { name: 'Dr. Arjun Mehta', dept: 'General Physician', exp: '10+ Years', edu: 'MBBS, MD', rating: 4.9, image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Dr. Neha Verma', dept: 'Pediatrician', exp: '8+ Years', edu: 'MBBS, DCH', rating: 5.0, image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Dr. Rajesh Kumar', dept: 'Cardiologist', exp: '12+ Years', edu: 'MBBS, DM Cardiology', rating: 4.8, image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Dr. Pooja Singh', dept: 'Gynecologist', exp: '9+ Years', edu: 'MBBS, MS', rating: 4.9, image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Dr. Karan Shah', dept: 'Orthopedic Surgeon', exp: '14+ Years', edu: 'MBBS, MS Ortho', rating: 4.7, image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Dr. Ayesha Khan', dept: 'Dermatologist', exp: '7+ Years', edu: 'MBBS, MD Derma', rating: 4.9, image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80' },
 ]
 
 export const services = [
@@ -48,10 +48,10 @@ export const services = [
 ]
 
 export const testimonials = [
-  { name: 'Priya Sharma', tag: 'Happy Patient', rating: 5, quote: 'The doctors are attentive and the staff is genuinely friendly. Best care I have received in the city.' },
-  { name: 'Aditya Rao', tag: 'Cardiology Patient', rating: 5, quote: 'My father\'s bypass recovery was smooth thanks to the cardiology team. They explained every step clearly.' },
-  { name: 'Meera Nair', tag: 'New Parent', rating: 5, quote: 'The pediatric ward felt safe and calm during a stressful time. Truly grateful for this team.' },
-  { name: 'Vikram Joshi', tag: 'Orthopedic Patient', rating: 4, quote: 'Quick diagnosis, honest advice, and a physiotherapy plan that actually worked for my knee.' },
+  { name: 'Priya Sharma', tag: 'Happy Patient', rating: 5, quote: 'The doctors are attentive and the staff is genuinely friendly. Best care I have received in the city.', image: 'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Aditya Rao', tag: 'Cardiology Patient', rating: 5, quote: 'My father\'s bypass recovery was smooth thanks to the cardiology team. They explained every step clearly.', image: 'https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Meera Nair', tag: 'New Parent', rating: 5, quote: 'The pediatric ward felt safe and calm during a stressful time. Truly grateful for this team.', image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Vikram Joshi', tag: 'Orthopedic Patient', rating: 4, quote: 'Quick diagnosis, honest advice, and a physiotherapy plan that actually worked for my knee.', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80' },
 ]
 
 export const insurancePartners = [
